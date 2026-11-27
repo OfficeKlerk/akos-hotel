@@ -10,3 +10,6 @@ hw3/hotel_named
 hw3/hotel_unnamed
 hw3/hotel_admin
 hw3/hotel_client
+hw4/hotel_server
+hw4/hotel_client
+hw4/hotel_observer
